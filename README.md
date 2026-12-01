@@ -170,10 +170,6 @@ Un commerçant accorde une remise de 5 % pour tout achat d'un montant compris en
 
 Écris un programme qui affiche le signe du produit de deux nombres réels, **sans calculer** ce produit. Le signe peut être positif, négatif ou nul.
 
-### Critères d'acceptation
-
-N'oublie pas de soumettre ton lien à la ressource une fois que tu as terminé !
-
 ---
 
 [Voir la solution](solution){:.alert-info}
