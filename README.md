@@ -13,6 +13,12 @@ Dans cette ressource, tu apprendras à utiliser les structures conditionnelles e
 - ✅ Comprendre le concept d’indentation
 - ✅ Savoir utiliser les structures conditionnelles en Python
 
+## Pré-requis
+
+Avoir validé la ressource suivante :
+
+[Voir la ressource "1.2 Python - Les opérateurs"](https://simplonco.github.io/data-1-2-python-les-operateurs/)
+
 ## L'indentation
 
 En Python, l'indentation consiste à ajouter des espaces ou des tabulations en début de ligne pour structurer le code. Contrairement à de nombreux autres langages, où des symboles comme `{}` sont utilisés pour délimiter des blocs de code, Python utilise uniquement l'indentation pour indiquer quelles instructions appartiennent à un même bloc.
